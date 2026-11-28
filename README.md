@@ -1,47 +1,69 @@
-# 👋 Hi, I'm Salah Qaraeen  
-### Backend Engineer | Distributed Systems | High-Performance APIs  
+# 👋 Hi, I'm Salah Qaraeen
+### Full-Stack Software Engineer | Java & PHP | Scalable Backend Systems
 
-🚀 Backend engineer focused on building scalable systems, event-driven architectures, and production-ready APIs.
+🚀 Computer Science graduate (Al al-Bayt University) and full-stack developer, currently training at Orange Coding Academy.
 
-I specialize in designing reliable data pipelines, optimizing databases for high throughput, and developing low-latency backend services.
+I build complete web applications, from Laravel and Spring Boot back ends to React front ends, and I design reliable data pipelines with Kafka and ClickHouse.
+
+🎯 **Looking for a junior software engineer role or internship.**
+
+📫 [LinkedIn](https://www.linkedin.com/in/salah-qaraeen/) · [Email](mailto:salahqaraeen7@gmail.com) · [Portfolio](https://github.com/salahqr/Portfolio)
 
 ---
 
 ## 🧠 Core Expertise
 
+- Full-Stack Web Development (Laravel, React, Node.js)
 - Scalable Backend Architecture
 - Distributed & Event-Driven Systems
-- High-Performance API Design
-- Database Optimization & Query Tuning
-- Real-Time Data Processing
+- REST API Design & Authentication
+- Database Design & Optimization
 
 ---
 
 ## 🔧 Tech Stack
 
-### Backend
-Spring Boot • Node.js • Express.js • REST APIs • WebSockets
+### Languages
+Java • PHP • TypeScript • JavaScript • Python • C++ • SQL
+
+### Back End
+Spring Boot • Laravel • Node.js • Express.js • REST APIs • WebSockets
+
+### Front End
+React • HTML5 • CSS3
 
 ### Distributed Systems
 Apache Kafka • Event-Driven Architecture • Streaming Pipelines
 
 ### Databases
-PostgreSQL • ClickHouse • Redis • MongoDB
-
-### Languages
-Java • TypeScript • JavaScript • Python • C++
+MySQL • PostgreSQL • ClickHouse • Redis • MongoDB
 
 ### DevOps & Tools
-Docker • Git • JWT • Postman • Linux 
+Docker • Git • JWT • Postman • Linux
 
 ---
 
-# 🛠 Featured Engineering Projects
+# 🛠 Featured Projects
+
+## 🔹 HR & Attendance System
+🔗 https://github.com/salahqr/HR-System
+
+Multi-role HR platform for managing employees, attendance and requests.
+
+**Highlights:**
+- Separate dashboards for admin, HR and employee roles
+- Door-camera check-in with AI face recognition
+- MySQL database design and Laravel back end
+- React interface
+
+**Stack:** Laravel • MySQL • React
+
+---
 
 ## 🔹 Real-Time Distributed Analytics Pipeline
 🔗 https://github.com/salahqr/Real-Time-Distributed-Analytics-Dashboard-Project
 
-High-throughput event processing system designed for real-time analytics.
+Graduation project: high-throughput event processing for real-time analytics.
 
 **Highlights:**
 - Processes 10,000+ events per minute using Kafka
@@ -50,8 +72,7 @@ High-throughput event processing system designed for real-time analytics.
 - Spring Boot APIs with average response time <120ms
 - Fully containerized with Docker
 
-**Architecture Focus:**
-Event Producers → Kafka → Stream Processing → ClickHouse → REST API Layer
+**Architecture:** Event Producers → Kafka → Stream Processing → ClickHouse → REST API
 
 ---
 
@@ -67,29 +88,34 @@ Production-ready RESTful backend built with Express & TypeScript.
 - Secure Stripe payment integration
 - Dockerized deployment
 
+**Stack:** TypeScript • Express • PostgreSQL • Prisma • Redis • Docker
+
 ---
 
 ## 🔹 Python Code Security Analyzer
 🔗 https://github.com/salahqr/Python-Code-Security-Analyzer
 
-Static analysis tool for detecting security vulnerabilities in Python code.
+CLI static-analysis tool that detects SQL injection patterns, XSS risks and hardcoded secrets, with structured JSON output.
 
-**Highlights:**
-- Detects SQL injection patterns, XSS risks, hardcoded secrets
-- CLI-based tool with structured JSON output
-- Designed for extensibility & rule-based scanning
+---
+
+# 🎓 Education & Training
+
+- **Orange Coding Academy**: Full-Stack Program (Laravel, React, HTML/CSS), 2026
+- **Al al-Bayt University**: Bachelor's in Computer Science, 2025
 
 ---
 
 # 📈 What I Care About
 
-- Writing clean, maintainable backend code
+- Writing clean, maintainable code
 - Designing systems that scale
-- Performance optimization
-- Production-grade reliability
+- Performance and production-grade reliability
 
 ---
 
 # 📫 Connect With Me
 
-LinkedIn: https://www.linkedin.com/in/salah-qaraeen-068975194/
+📧 salahqaraeen7@gmail.com
+💼 [LinkedIn](https://www.linkedin.com/in/salah-qaraeen/)
+🌐 [Portfolio](https://github.com/salahqr/Portfolio)
